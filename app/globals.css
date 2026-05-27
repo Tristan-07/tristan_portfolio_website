@@ -1,0 +1,430 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #0ea5e9;
+  --primary-dark: #0284c7;
+  --accent: #8b5cf6;
+  --accent-pink: #ec4899;
+  --dark-bg: #0a0a0f;
+  --dark-card: #13131f;
+  --light-bg: #f8fafc;
+  --light-card: #ffffff;
+}
+
+/* Light Mode Colors */
+.light {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --text-primary: #1a1a2e;
+  --text-secondary: #64748b;
+  --glass-bg: rgba(0, 0, 0, 0.05);
+  --glass-border: rgba(0, 0, 0, 0.1);
+}
+
+/* Dark Mode Colors */
+.dark {
+  --bg-primary: #0a0a0f;
+  --bg-secondary: #13131f;
+  --text-primary: #ffffff;
+  --text-secondary: #94a3b8;
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply antialiased;
+  font-family: 'Inter', sans-serif;
+  @apply bg-[var(--bg-primary)] text-[var(--text-primary)];
+}
+
+/* Light Mode Overrides */
+.light body {
+  background: #f8fafc;
+  color: #1a1a2e;
+}
+
+.light .glass {
+  background: rgba(0, 0, 0, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.light .glass-dark {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.light .text-gray-400 {
+  color: #64748b;
+}
+
+.light .text-gray-300 {
+  color: #475569;
+}
+
+.light .text-gray-500 {
+  color: #64748b;
+}
+
+.light .heading {
+  color: #1a1a2e;
+}
+
+.light .subheading {
+  color: #334155;
+}
+
+.light .btn-secondary {
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  background: rgba(0, 0, 0, 0.03);
+}
+
+.light .btn-secondary:hover {
+  background: rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+/* Light Mode Scrollbar */
+.light ::-webkit-scrollbar-track {
+  background: #e2e8f0;
+}
+
+.light ::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #0ea5e9, #8b5cf6);
+}
+
+/* Light Mode Section Backgrounds */
+.light .section,
+.light #skills,
+.light #portfolio {
+  background: #f8fafc;
+}
+
+.light #about,
+.light #services,
+.light #testimonials {
+  background: #f8fafc;
+}
+
+.light #timeline,
+.light #stats,
+.light #contact,
+.light #footer {
+  background: #f1f5f9;
+}
+
+/* Light Mode Cards */
+.light .testimonial-card,
+.light .service-card,
+.light .project-card {
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.light .card-hover:hover {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1), 0 0 20px rgba(14, 165, 233, 0.1);
+}
+
+/* Light Mode Input Fields */
+.light .input-field {
+  background: rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  color: #1a1a2e;
+}
+
+.light .input-field:focus {
+  border-color: #0ea5e9;
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1);
+}
+
+/* Light Mode Skill Badge */
+.light .skill-badge {
+  background: rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.light .skill-badge:hover {
+  border-color: #0ea5e9;
+  background: rgba(14, 165, 233, 0.1);
+}
+
+/* Light Mode Progress Bar */
+.light .progress-bar {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #0ea5e9, #8b5cf6);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #38bdf8, #a78bfa);
+}
+
+/* Glassmorphism */
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-dark {
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Gradient Text */
+.gradient-text {
+  background: linear-gradient(135deg, #0ea5e9 0%, #8b5cf6 50%, #ec4899 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Gradient Border */
+.gradient-border {
+  position: relative;
+}
+
+.gradient-border::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  background: linear-gradient(135deg, #0ea5e9, #8b5cf6, #ec4899);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+/* Glow Effects */
+.glow-primary {
+  box-shadow: 0 0 30px rgba(14, 165, 233, 0.3);
+}
+
+.glow-accent {
+  box-shadow: 0 0 30px rgba(139, 92, 246, 0.3);
+}
+
+.glow-pink {
+  box-shadow: 0 0 30px rgba(236, 72, 153, 0.3);
+}
+
+/* Animated Background */
+.animated-bg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.blob {
+  position: absolute;
+  filter: blur(80px);
+  opacity: 0.5;
+  animation: blob 7s infinite;
+}
+
+.blob-1 {
+  top: 10%;
+  left: 20%;
+  width: 400px;
+  height: 400px;
+  background: #0ea5e9;
+  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+}
+
+.blob-2 {
+  top: 60%;
+  right: 20%;
+  width: 300px;
+  height: 300px;
+  background: #8b5cf6;
+  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  animation-delay: 2s;
+}
+
+.blob-3 {
+  bottom: 20%;
+  left: 40%;
+  width: 350px;
+  height: 350px;
+  background: #ec4899;
+  border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+  animation-delay: 4s;
+}
+
+/* Card Hover Effect */
+.card-hover {
+  @apply transition-all duration-300;
+}
+
+.card-hover:hover {
+  @apply -translate-y-2;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3), 0 0 20px rgba(14, 165, 233, 0.2);
+}
+
+/* Button Styles */
+.btn-primary {
+  @apply px-6 py-3 rounded-full font-semibold transition-all duration-300;
+  background: linear-gradient(135deg, #0ea5e9, #8b5cf6);
+}
+
+.btn-primary:hover {
+  @apply scale-105;
+  box-shadow: 0 0 30px rgba(14, 165, 233, 0.5);
+}
+
+.btn-secondary {
+  @apply px-6 py-3 rounded-full font-semibold transition-all duration-300 border border-white/20;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.btn-secondary:hover {
+  @apply bg-white/10 border-white/30;
+}
+
+/* Smooth Reveal Animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Timeline Styles */
+.timeline-line {
+  @apply absolute left-1/2 transform -translate-x-1/2;
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(180deg, #0ea5e9, #8b5cf6, #ec4899);
+}
+
+/* Progress Bar */
+.progress-bar {
+  @apply h-2 rounded-full overflow-hidden bg-white/10;
+}
+
+.progress-fill {
+  @apply h-full rounded-full;
+  background: linear-gradient(90deg, #0ea5e9, #8b5cf6);
+}
+
+/* Input Styles */
+.input-field {
+  @apply w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 transition-all duration-300 outline-none;
+}
+
+/* Modal Overlay */
+.modal-overlay {
+  @apply fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex items-center justify-center;
+}
+
+/* Testimonial Card */
+.testimonial-card {
+  @apply p-6 rounded-2xl glass;
+}
+
+/* Service Card */
+.service-card {
+  @apply p-6 rounded-2xl glass card-hover;
+}
+
+/* Project Card */
+.project-card {
+  @apply overflow-hidden rounded-2xl glass card-hover;
+}
+
+/* Skill Badge */
+.skill-badge {
+  @apply px-4 py-2 rounded-full bg-white/5 border border-white/10 hover:border-primary-500 hover:bg-primary-500/10 transition-all duration-300 cursor-pointer;
+}
+
+/* Section Padding */
+.section {
+  @apply py-20 px-4 md:px-8 lg:px-16;
+}
+
+/* Container */
+.container-custom {
+  @apply max-w-7xl mx-auto px-4;
+}
+
+/* Heading Styles */
+.heading {
+  @apply text-4xl md:text-5xl lg:text-6xl font-bold;
+}
+
+.subheading {
+  @apply text-xl md:text-2xl font-semibold text-gray-400;
+}
+
+/* Body Text */
+.body-text {
+  @apply text-gray-400 leading-relaxed;
+}
+
+/* Active Link */
+.active-link {
+  @apply text-primary-500;
+}
+
+/* Star Rating */
+.star {
+  @apply text-yellow-400;
+}
+
+/* Dark mode specific */
+.dark .light-only {
+  display: none;
+}
+
+.light .dark-only {
+  display: none;
+}
+
+/* Floating Animation for Profile */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+.float-animation {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Pulse Ring */
+@keyframes pulse-ring {
+  0% { transform: scale(0.8); opacity: 1; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+
+.pulse-ring {
+  animation: pulse-ring 2s ease-out infinite;
+}

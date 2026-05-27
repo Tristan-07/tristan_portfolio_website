@@ -1,0 +1,28 @@
+Julianne Tristan Dequina
+Full Stack Web Developer & Creative Designer
+
+Email: dequinatristan82@gmail.com
+Phone: 09262944465
+Location: Veruela, Agusan del Sur
+
+Summary
+- 2 years freelance experience
+- Full-stack web development (Next.js/React, TypeScript)
+- UI/UX and brand/logo design
+
+Experience
+- Freelance | Full Stack Web Developer | 2020 - Present
+- UI/UX Designer | Digital Agency | 2019 - 2020
+- Junior Web Developer | Tech Startup | 2018 - 2019
+
+Education
+- BS Information Technology | Agusan del Sur State College | 2014 - 2018
+
+Skills
+- Web Development: HTML/CSS, JS/TS, React/Next.js, Node.js, Tailwind CSS
+- UI/UX Design: Figma, wireframing, prototyping, user research
+- Design: Photoshop, Illustrator, logo design, brand identity
+
+Note
+This is a placeholder CV file. Replace it with your real PDF before going live.
+
